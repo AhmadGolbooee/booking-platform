@@ -1,0 +1,14 @@
+{
+  "name": "booking-platform",
+  "version": "1.0.0",
+  "description": "Appointment booking platform: availability engine, double-booking prevention, role-based API and SQLite persistence.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning src/server.js",
+    "seed": "node --no-warnings=ExperimentalWarning scripts/seed.js",
+    "test": "node --no-warnings=ExperimentalWarning --test test/*.test.js"
+  },
+  "keywords": ["booking", "scheduling", "rest-api", "sqlite", "node"],
+  "license": "MIT"
+}
