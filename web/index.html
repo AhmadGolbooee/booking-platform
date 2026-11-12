@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Booking — demo client</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Book an appointment</h1>
+    <p>Minimal client for the Booking API. Start the server first (<code>npm start</code>).</p>
+  </header>
+  <main>
+    <label>Service <select id="service"></select></label>
+    <label>Date <input id="date" type="date" value="2026-12-07" /></label>
+    <label>Name <input id="name" type="text" value="Demo User" /></label>
+    <label>Email <input id="email" type="email" value="demo@book.local" /></label>
+    <label>Password <input id="password" type="password" value="secret1" /></label>
+    <button id="load">Load availability</button>
+    <div id="slots" class="slots"></div>
+    <div id="log" class="log"></div>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
